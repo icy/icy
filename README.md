@@ -1,4 +1,4 @@
-e* Current tech. blog:
+* Current tech. blog:
     * [My 10-yo laptop tuning](https://github.com/icy/blog)
     * [Some notes @ Linux](https://github.com/icy/blog/blob/main/Linux.md)
     * [My Nas tips tricks and problems](https://github.com/icy/blog/blob/main/NAS.md) , also the [TrueNas setup](https://github.com/icy/blog/blob/main/tNAS.md)
