@@ -1,4 +1,4 @@
-* Current tech. blog:
+e* Current tech. blog:
     * [My 10-yo laptop tuning](https://github.com/icy/blog)
     * [Some notes @ Linux](https://github.com/icy/blog/blob/main/Linux.md)
     * [My Nas tips tricks and problems](https://github.com/icy/blog/blob/main/NAS.md) , also the [TrueNas setup](https://github.com/icy/blog/blob/main/tNAS.md)
@@ -9,4 +9,4 @@
 * My public vibe projects
    * Vibe maths with [my master thesis @2006](https://github.com/icy/vibe-my-master-thesis) -- symbolic computing and/or proof verification [![verify](https://github.com/icy/vibe-my-master-thesis/actions/workflows/verify.yml/badge.svg)](https://github.com/icy/vibe-my-master-thesis/actions/workflows/verify.yml)
    * [Vibe privatebin scripts (bash/python)](https://github.com/icy/vibe-privatebin/tree/main), simple enough to quickly understand how privatebin is working
-   * Record what/when agent makes mistakes: [Appl eater](https://github.com/icy/apple-eater)
+   * Record what/when agent makes mistakes: [Apple eater](https://github.com/icy/apple-eater)
