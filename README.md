@@ -10,3 +10,4 @@
    * Vibe maths with [my master thesis @2006](https://github.com/icy/vibe-my-master-thesis) -- symbolic computing and/or proof verification [![verify](https://github.com/icy/vibe-my-master-thesis/actions/workflows/verify.yml/badge.svg)](https://github.com/icy/vibe-my-master-thesis/actions/workflows/verify.yml)
    * [Vibe privatebin scripts (bash/python)](https://github.com/icy/vibe-privatebin/tree/main), simple enough to quickly understand how privatebin is working
    * Record what/when agent makes mistakes: [Apple eater](https://github.com/icy/apple-eater)
+   * Family LLM chat, focus on privacy and simplicity: https://llmchat.viettug.org/ (Invitation is required.)
